@@ -11,6 +11,7 @@ import { JSFirebaseContent } from './backend/js/firebase'
 import { JSNestContent } from './backend/js/nestjs'
 import { JSNodeContent } from './backend/js/nodejs'
 import { JStRPCContent } from './backend/js/trpc'
+import { JSSvelteKitContent } from './backend/js/sveltekit'
 import { PythonAWSContext } from './backend/python/aws'
 import { PythonAzureContext } from './backend/python/azure'
 import { PythonDjangoContext } from './backend/python/django'
@@ -86,6 +87,7 @@ export enum QuickStartType {
   JSNodejs = 'nodejs',
   JSNestjs = 'nestjs',
   JStRPC = 'trpc',
+  JSSvelteKit = 'sveltekit',
   HTTPOTLP = 'http-otlp',
   RubyOther = 'other',
   RubyRails = 'rails',
@@ -154,6 +156,7 @@ export const quickStartContent = {
       [QuickStartType.JSNodejs]: JSNodeContent,
       [QuickStartType.JSNestjs]: JSNestContent,
       [QuickStartType.JStRPC]: JStRPCContent,
+      [QuickStartType.JSSvelteKit]: JSSvelteKitContent,
     },
     ruby: {
       [QuickStartType.RubyRails]: RubyRailsContent,
